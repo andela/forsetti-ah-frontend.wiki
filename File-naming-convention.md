@@ -2,6 +2,31 @@
 
 The following conventions will help uniformity in our file naming.
 
+### Component File Naming
+***
+We favour the Pascal naming convention. Files created should be named using the following format:
+
+```
+{file title}.{file type}.{file extension}
+```
+
+`file title` - Indicates what the file is about. Examples include `Employee`, `Permission`, `Role`, etc.
+
+`file type` - Indicates the type of the file. These should be `component` A file should have only one type.
+
+`file extension` - Denotes the extension of the file, eg, `js`, `jsx` etc.
+
+For example, an ExampleFile controller would be broken down thus:
+
+```
+file title: UserProfile
+file type: component
+file extension: js
+```
+
+Giving us `UserProfile.component.js`.
+***
+
 ### File Naming
 ***
 We favour the `dot separated` + `kebab-case` convention. Files created should be named using the following format:
